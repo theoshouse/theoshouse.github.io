@@ -5,8 +5,8 @@
   --accent: #0645ad;
   --background: #fff;
   --border: #e5e5e5;
-  --font: "Times New Roman", Times, serif;
-  --ui-font: "Times New Roman", Times, serif;
+  --font: Inter, Helvetica, Arial, sans-serif;
+  --ui-font: Inter, Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
