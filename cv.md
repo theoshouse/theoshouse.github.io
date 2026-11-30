@@ -3,6 +3,8 @@ title: CV
 permalink: /cv/
 ---
 
+<div class="cv" markdown="1">
+
 Authorized to work in the US, Canada and the EU.
 
 [Download my CV as a PDF](/files/cv.pdf)
@@ -95,3 +97,5 @@ Oversaw a classroom of children in a francophone work environment.
 **Blogging.** I write about economics, animal welfare, politics, music, and more on my [blog](/blog/) and on [Substack](https://theoshouse.substack.com/).
 
 **Piano.** I play jazz and classical piano. My high school band made the finals of the [Essentially Ellington](https://jazztimes.com/blog/jazz-at-lincoln-center-announces-2022-essentially-ellington-competition-winners/) national jazz competition at the Lincoln Center, where I received an award for outstanding piano.
+
+</div>
