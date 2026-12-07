@@ -103,3 +103,19 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 .cv h2 + p, .cv h2 + p:has(> strong:first-child) { margin-top: 0.75rem; }
 .cv ul { margin: 0.75rem 0 0; padding-left: 1.2rem; }
 .cv li { margin-bottom: 0.35rem; }
+
+/* Side notes: on wide screens, footnotes sit in the right margin next to where they are cited (see assets/sidenotes.js) */
+article.post { position: relative; }
+.sidenote { display: none; }
+.has-sidenotes .sidenote {
+  display: block;
+  position: absolute;
+  left: calc(100% + 2.5rem);
+  width: 260px;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.has-sidenotes .sidenote p { margin: 0; display: inline; }
+.sidenote-number { font-weight: 600; }
+.has-sidenotes .footnotes { display: none; }
