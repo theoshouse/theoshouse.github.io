@@ -105,7 +105,7 @@ This claim needs a source.[^1]
 [^1]: Here is the source, with a [link](https://example.com).
 ```
 
-The site numbers the footnotes for you, in order, and puts them at the bottom of the post with links back and forth. You can use words instead of numbers (`[^source]`) if that's easier to keep track of.
+The site numbers the footnotes for you, in order. On wide screens each note appears in the right margin, level with its number in the text; on phones and narrow windows the notes appear at the bottom of the post instead, with links back and forth. You can use words instead of numbers (`[^source]`) if that's easier to keep track of.
 
 ## Add a picture
 
