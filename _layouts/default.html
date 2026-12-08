@@ -29,6 +29,7 @@
     <p>
       {% if site.email %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
       {% for link in site.links %} · <a href="{{ link.url }}">{{ link.name }}</a>{% endfor %}
+      · <a class="pledge" href="https://www.givingwhatwecan.org/pledge" title="I’ve taken the Giving What We Can 10% Pledge"><svg viewBox="0 0 10 10" width="0.8em" height="0.8em" aria-hidden="true"><path d="M5 0.4 9.6 5 5 9.6 0.4 5Z" fill="#F4900C"/></svg> <span>10% Pledge</span></a>
     </p>
     <p>© {{ site.time | date: "%Y" }}{% if site.title != "" %} {{ site.title }}{% endif %}</p>
   </footer>
