@@ -119,3 +119,8 @@ article.post { position: relative; }
 .has-sidenotes .sidenote p { margin: 0; display: inline; }
 .sidenote-number { font-weight: 600; }
 .has-sidenotes .footnotes { display: none; }
+
+/* Giving What We Can pledge link in the footer: orange diamond, only the words underlined */
+.pledge { text-decoration: none; white-space: nowrap; }
+.pledge span { text-decoration: underline; }
+.pledge svg { vertical-align: -0.05em; }
