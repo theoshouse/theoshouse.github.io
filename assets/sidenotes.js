@@ -37,4 +37,10 @@
   window.addEventListener("resize", layout);
   window.addEventListener("load", layout);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+  // Pictures load lazily as the reader scrolls, which pushes the text down
+  // after the notes were placed. Place them again whenever that happens.
+  article.querySelectorAll("img").forEach(function (img) {
+    if (!img.complete) img.addEventListener("load", layout);
+  });
+  if (window.ResizeObserver) new ResizeObserver(layout).observe(article);
 })();
