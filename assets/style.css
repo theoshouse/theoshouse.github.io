@@ -5,8 +5,8 @@
   --accent: #0645ad;
   --background: #fff;
   --border: #e5e5e5;
-  --font: "Libre Franklin", "Franklin Gothic Book", "Franklin Gothic", Arial, sans-serif;
-  --ui-font: "Libre Franklin", "Franklin Gothic Book", "Franklin Gothic", Arial, sans-serif;
+  --font: "Franklin Gothic Book", "ITC Franklin Gothic", "Franklin Gothic", "Franklin Gothic Medium", Helvetica, Arial, sans-serif;
+  --ui-font: "Franklin Gothic Book", "ITC Franklin Gothic", "Franklin Gothic", "Franklin Gothic Medium", Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
