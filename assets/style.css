@@ -48,6 +48,9 @@ a { color: var(--accent); }
 
 main { padding: 1.5rem 0 2rem; }
 
+/* Justified text. Hyphenation breaks long words at line ends so justified lines don't get big gaps. */
+main p, main li, blockquote, .has-sidenotes .sidenote { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+
 h1, h2, h3 { font-family: var(--ui-font); line-height: 1.15; }
 .name { font-family: var(--name-font); font-weight: 700; }
 h1 { font-size: 2rem; margin-top: 0.5rem; }
