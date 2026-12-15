@@ -15,7 +15,7 @@ This file is a guide for you. It does not appear on the website.
 | `podcasts.md` | The Podcasts page. It updates itself, so you never need to edit it |
 | `assets/images/` | Pictures, including your profile photo (`profile.jpg`) |
 | `files/` | Downloadable files, such as `cv.pdf` |
-| `assets/style.css` | Colours and fonts |
+| `assets/style.css` | Colours and fonts (the site uses Libre Franklin, a free version of Franklin Gothic) |
 | `_layouts/` | The page design. Leave this alone unless you want to change the layout |
 | `substack.html` | Sends anyone who visits the old Substack page to your Blog page. Leave it alone |
 | `.pages.yml` | Settings for the optional visual editor (see the end of this guide) |
