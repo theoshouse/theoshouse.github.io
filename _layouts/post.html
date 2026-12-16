@@ -2,8 +2,6 @@
 layout: default
 ---
 <article class="post">
-  <h1>{{ page.title | smartify }}</h1>
-  <p class="post-date">{{ page.date | date: "%B %-d, %Y" }}</p>
   {{ content }}
   {% if page.also_on %}
   <p class="also-on">Also published on

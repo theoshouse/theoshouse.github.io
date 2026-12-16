@@ -3,8 +3,6 @@ title: Blog
 permalink: /blog/
 ---
 
-# Blog
-
 {% for post in site.posts %}
 <div class="post-item">
   <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | smartify }}</a>

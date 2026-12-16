@@ -1,14 +1,22 @@
-/* Colours and fonts. Change these values to restyle the whole site. */
+/* Colours, fonts and sizes. Change these values to restyle the whole site. */
 :root {
-  --text: #000;
-  --muted: #000;
-  --accent: #0645ad;
-  --background: #fff;
-  --border: #e5e5e5;
+  --text: #000;            /* all text */
+  --muted: #6d6e72;        /* side notes */
+  --blue: #69a3d3;         /* footer band, footnote numbers, link underlines */
+  --band: #dcdde0;         /* grey band at the top */
+  --background: #f4f4f5;   /* page background */
+  --border: #cfd0d4;
   --font: Verdana, "DejaVu Sans", "DejaVu Sans Web", sans-serif;
   --ui-font: Verdana, "DejaVu Sans", "DejaVu Sans Web", sans-serif;
-  --name-font: "Radio Canada", Verdana, sans-serif;
+  --title-font: "Latin Modern Roman", "Latin Modern Roman Web", Georgia, serif;
+  /* Only three text sizes: small (menu, dates, notes, footer), body, and titles. */
+  --small: 0.8125rem;
+  --body: 1rem;
+  --title: 2.2rem;
 }
+
+/* Latin Modern Roman Bold (the LaTeX typeface) for your name and titles. Free under the GUST Font License, see fonts/LatinModern-LICENSE.txt. */
+@font-face { font-family: "Latin Modern Roman Web"; src: url("fonts/LatinModernRoman-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 
 /* DejaVu Sans is a free look-alike of Verdana, downloaded only by devices without Verdana (such as Android phones). */
 @font-face { font-family: "DejaVu Sans Web"; src: url("fonts/DejaVuSans.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
@@ -20,63 +28,74 @@
 
 body {
   margin: 0;
-  max-width: 870px;
-  padding: 0 1.25rem;
   font-family: var(--font);
-  font-size: 1rem;
+  font-size: var(--body);
   line-height: 1.15;
   color: var(--text);
   background: var(--background);
 }
 
-a { color: var(--accent); }
+/* Links are black with a blue underline */
+a { color: var(--text); text-decoration-color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 0.15em; }
 
+/* The grey band at the top holds the menu and the page title */
+.band { background: var(--band); }
+.site-header, .page-heading, main, .site-footer p {
+  max-width: 870px;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
 .site-header {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
   gap: 0.5rem;
-  padding: 1.5rem 0 1rem;
-  border-bottom: 1px solid var(--border);
+  padding-top: 1.5rem;
   font-family: var(--ui-font);
+  font-size: var(--small);
 }
-.site-title { font-family: var(--name-font); font-weight: 700; font-size: 1.25rem; color: var(--text); text-decoration: none; }
-.site-header nav a { margin-left: 1.1rem; color: var(--accent); text-decoration: none; }
+.site-title { font-family: var(--title-font); font-weight: 700; color: var(--text); text-decoration: none; }
+.site-header nav a { margin-left: 1.4rem; text-decoration: none; }
 .site-header nav a:first-child { margin-left: 0; }
-.site-header nav a:hover, .site-header nav a.current { text-decoration: underline; }
+.site-header nav a:hover { text-decoration: underline; text-decoration-color: var(--blue); }
+.site-header nav a.current { font-weight: 700; }
+.page-heading { padding-top: 2.5rem; padding-bottom: 2rem; }
+.page-heading h1 { margin: 0; }
+.page-heading .post-date { margin: 0.6rem 0 0; }
 
-main { padding: 1.5rem 0 2rem; }
+main { padding-top: 2rem; padding-bottom: 3rem; display: flow-root; }
 
 /* Justified text. Hyphenation breaks long words at line ends so justified lines don't get big gaps. */
 main p, main li, blockquote, .has-sidenotes .sidenote { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 
-h1, h2, h3 { font-family: var(--ui-font); line-height: 1.15; }
-.name { font-family: var(--name-font); font-weight: 700; }
-h1 { font-size: 2rem; margin-top: 0.5rem; }
-h2 { font-size: 1.35rem; margin-top: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 0.25rem; }
+h1 { font-family: var(--title-font); font-weight: 700; font-size: var(--title); line-height: 1.1; }
+h2, h3, h4 { font-family: var(--ui-font); font-size: var(--body); font-weight: 700; line-height: 1.15; margin-top: 2rem; }
 
 img { max-width: 100%; height: auto; }
 .profile-photo { width: 160px; height: 160px; object-fit: cover; float: right; margin: 0 0 1rem 1.5rem; }
 
 .post-item { margin-bottom: 1.5rem; }
-.post-link { font-family: var(--ui-font); font-size: 1.2rem; font-weight: 600; text-decoration: none; }
+.post-link { font-family: var(--ui-font); font-size: var(--body); font-weight: 700; text-decoration: none; }
+.post-link:hover { text-decoration: underline; text-decoration-color: var(--blue); }
 .post-item p { margin: 0.25rem 0 0; }
-.post-date { display: block; color: var(--muted); font-family: var(--ui-font); font-size: 0.9rem; }
-.also-on { margin-top: 2rem; font-family: var(--ui-font); font-size: 0.95rem; color: var(--muted); }
+.post-date { display: block; font-family: var(--ui-font); font-size: var(--small); }
+.also-on { margin-top: 2rem; font-family: var(--ui-font); }
 .back { margin-top: 2.5rem; font-family: var(--ui-font); }
 
 blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--border); color: var(--muted); }
-code { font-size: 0.9em; background: #f4f4f4; padding: 0.1em 0.3em; border-radius: 3px; }
+code { font-size: 0.9em; background: var(--band); padding: 0.1em 0.3em; border-radius: 3px; }
 
+/* The blue band at the bottom */
 .site-footer {
-  border-top: 1px solid var(--border);
-  padding: 1rem 0 2rem;
-  color: var(--muted);
+  background: var(--blue);
+  padding: 1.25rem 0 1.75rem;
+  color: #fff;
   font-family: var(--ui-font);
-  font-size: 0.9rem;
+  font-size: var(--small);
 }
 .site-footer p { margin: 0.25rem 0; }
+.site-footer a { color: #fff; text-decoration-color: #fff; text-decoration-thickness: 1px; }
 
 @media (max-width: 520px) {
   .profile-photo { float: none; display: block; margin: 0 auto 1rem; }
@@ -85,17 +104,18 @@ code { font-size: 0.9em; background: #f4f4f4; padding: 0.1em 0.3em; border-radiu
 
 /* Footnotes in blog posts. Write [^1] in the text and [^1]: Note text. at the end. */
 sup { line-height: 0; }
-a.footnote { text-decoration: none; padding: 0 0.1em; font-family: var(--ui-font); font-size: 0.85em; }
-.footnotes { margin-top: 2.5rem; padding-top: 0.75rem; border-top: 1px solid var(--border); font-size: 0.92rem; color: var(--muted); }
+a.footnote { text-decoration: none; padding: 0 0.1em; font-family: var(--ui-font); font-size: var(--small); font-weight: 700; color: var(--blue); }
+.footnotes { margin-top: 2.5rem; padding-top: 0.75rem; border-top: 1px solid var(--border); font-size: var(--small); color: var(--muted); }
+.footnotes li::marker { color: var(--blue); font-weight: 700; }
 .footnotes ol { padding-left: 1.4rem; }
 .footnotes li { margin-bottom: 0.5rem; }
-.footnotes li:target { background: #f0f0f0; }
+.footnotes li:target { background: var(--band); }
 a.reversefootnote { text-decoration: none; margin-left: 0.25em; }
 
 /* Pictures, videos and podcast players inside posts */
 figure { margin: 1.5rem 0; }
 figure img { display: block; margin: 0 auto; }
-figcaption { margin-top: 0.4rem; font-size: 0.85rem; text-align: center; }
+figcaption { margin-top: 0.4rem; font-size: var(--small); text-align: center; }
 .embed { margin: 1.25rem 0; }
 .embed iframe { display: block; width: 100%; border: 0; border-radius: 12px; }
 .embed-video iframe { aspect-ratio: 16 / 9; height: auto; border-radius: 0; }
@@ -110,7 +130,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 /* CV page: each entry's title line sits close to its description, with a clear gap between entries */
 .cv p { margin: 0 0 0.25rem; }
 .cv p:has(> strong:first-child) { margin-top: 1rem; }
-.cv h2 { margin: 1.75rem 0 0.5rem; }
+.cv h2 { margin: 1.75rem 0 0.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.25rem; }
 .cv h2 + p, .cv h2 + p:has(> strong:first-child) { margin-top: 0.75rem; }
 .cv ul { margin: 0.75rem 0 0; padding-left: 1.2rem; }
 .cv li { margin-bottom: 0.35rem; }
@@ -123,15 +143,15 @@ article.post { position: relative; }
   position: absolute;
   left: calc(100% + 2.5rem);
   width: 260px;
-  font-size: 0.85rem;
-  line-height: 1.35;
+  font-size: var(--small);
+  line-height: 1.4;
   color: var(--muted);
 }
 .has-sidenotes .sidenote p { margin: 0; display: inline; }
-.sidenote-number { font-weight: 600; }
+.sidenote-number { font-weight: 700; color: var(--blue); }
 .has-sidenotes .footnotes { display: none; }
 
-/* Giving What We Can pledge link in the footer: orange diamond, only the words underlined */
+/* Giving What We Can pledge link in the footer: diamond, only the words underlined */
 .pledge { text-decoration: none; white-space: nowrap; }
 .pledge span { text-decoration: underline; }
 .pledge svg { vertical-align: -0.05em; }

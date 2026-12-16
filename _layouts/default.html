@@ -5,20 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title and site.title != "" %}{{ page.title | smartify }} | {{ site.title }}{% else %}{{ page.title | default: site.title | smartify }}{% endif %}</title>
   <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Radio+Canada:wght@700&display=swap">
+  <link rel="preload" href="{{ '/assets/fonts/LatinModernRoman-Bold.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
-  <header class="site-header">
-    {% if site.title != "" %}<a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
-    <nav>
-      {% for item in site.navigation %}
-        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="current"{% endif %}>{{ item.name }}</a>
-      {% endfor %}
-    </nav>
-  </header>
+  <div class="band">
+    <header class="site-header">
+      {% if site.title != "" %}<a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
+      <nav>
+        {% for item in site.navigation %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="current"{% endif %}>{{ item.name }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+    {% assign heading = page.heading | default: page.title %}
+    {% if heading %}
+    <div class="page-heading">
+      <h1>{{ heading | smartify }}</h1>
+      {% if page.collection == "posts" %}<p class="post-date">{{ page.date | date: "%B %-d, %Y" }}</p>{% endif %}
+    </div>
+    {% endif %}
+  </div>
 
   <main>
     {% if page.photo %}<img class="profile-photo" src="{{ page.photo | relative_url }}" alt="Profile photo">{% endif %}
@@ -29,7 +36,7 @@
     <p>
       {% if site.email %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
       {% for link in site.links %} · <a href="{{ link.url }}">{{ link.name }}</a>{% endfor %}
-      · <a class="pledge" href="https://www.givingwhatwecan.org/pledge" title="I’ve taken the Giving What We Can 10% Pledge"><svg viewBox="0 0 10 10" width="0.8em" height="0.8em" aria-hidden="true"><path d="M5 0.4 9.6 5 5 9.6 0.4 5Z" fill="#F4900C"/></svg> <span>10% Pledge</span></a>
+      · <a class="pledge" href="https://www.givingwhatwecan.org/pledge" title="I’ve taken the Giving What We Can 10% Pledge"><svg viewBox="0 0 10 10" width="0.8em" height="0.8em" aria-hidden="true"><path d="M5 0.4 9.6 5 5 9.6 0.4 5Z" fill="currentColor"/></svg> <span>10% Pledge</span></a>
     </p>
     <p>© {{ site.time | date: "%Y" }}{% if site.title != "" %} {{ site.title }}{% endif %}</p>
   </footer>
