@@ -6,7 +6,7 @@ This file is a guide for you. It does not appear on the website.
 
 | File or folder | What it is |
 |---|---|
-| `_config.yml` | Your name, email, footer links and the top menu |
+| `_config.yml` | Your name, email, footer links, and the top menu |
 | `index.md` | Your home page (bio) |
 | `cv.md` | Your CV page |
 | `blog.md` | The list of blog posts. It updates itself, so you never need to edit it |
@@ -15,7 +15,7 @@ This file is a guide for you. It does not appear on the website.
 | `podcasts.md` | The Podcasts page. It updates itself, so you never need to edit it |
 | `assets/images/` | Pictures, including your profile photo (`profile.jpg`) |
 | `files/` | Downloadable files, such as `cv.pdf` |
-| `assets/style.css` | Colours, fonts and text sizes, all listed at the top of the file. Text is in Verdana; your name and page titles are in Latin Modern Roman Bold (the LaTeX typeface). There are only three text sizes: small, body and title |
+| `assets/style.css` | Colours, fonts, and text sizes, all listed at the top of the file. Text is in Verdana; your name and page titles are in Latin Modern Roman Bold (the LaTeX typeface). There are only three text sizes: small, body, and title |
 | `_layouts/` | The page design. Leave this alone unless you want to change the layout |
 | `substack.html` | Sends anyone who visits the old Substack page to your Blog page. Leave it alone |
 | `.pages.yml` | Settings for the optional visual editor (see the end of this guide) |
@@ -81,7 +81,7 @@ A sentence or two about the guest.
 <div class="embed"><iframe src="https://open.spotify.com/embed/episode/PUT-THE-CODE-HERE" title="Spotify" height="152" loading="lazy" allow="encrypted-media"></iframe></div>
 ```
 
-To hide an episode without deleting it, add the line `published: false` between the `---` lines. The Kelley Vlahos, Anatol Lieven and Connor Echols episodes are hidden this way; delete that line to show one.
+To hide an episode without deleting it, add the line `published: false` between the `---` lines. The Kelley Vlahos, Anatol Lieven, and Connor Echols episodes are hidden this way; delete that line to show one.
 
 ## Formatting cheat sheet
 
@@ -118,7 +118,7 @@ To change your profile photo, upload your own photo named `profile.jpg` into `as
 
 Upload your CV into the `files` folder with the name `cv.pdf`. It replaces the placeholder, and the "Download my CV" link on the CV page will point to it.
 
-## Change your name, email or the menu
+## Change your name, email, or the menu
 
 Edit `_config.yml`. The comments in the file (lines starting with `#`) explain each setting. Keep the quotation marks and the spacing at the start of each line; this file is sensitive to indentation.
 
@@ -173,6 +173,6 @@ If you prefer a word-processor-style editor to editing files on GitHub:
 
 1. Go to https://app.pagescms.org and sign in with GitHub.
 2. Choose your `yourusername.github.io` repository.
-3. You will see **Blog posts**, **About page**, **CV page** and **Site settings** in the menu. Click **Add an entry** under Blog posts to write a post; the file name and date are handled for you.
+3. You will see **Blog posts**, **About page**, **CV page**, and **Site settings** in the menu. Click **Add an entry** under Blog posts to write a post; the file name and date are handled for you.
 
 Saving in Pages CMS saves to GitHub in the same way, so you can switch between the two methods at any time.
