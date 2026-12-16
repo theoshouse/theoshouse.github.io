@@ -15,7 +15,7 @@ This file is a guide for you. It does not appear on the website.
 | `podcasts.md` | The Podcasts page. It updates itself, so you never need to edit it |
 | `assets/images/` | Pictures, including your profile photo (`profile.jpg`) |
 | `files/` | Downloadable files, such as `cv.pdf` |
-| `assets/style.css` | Colours and fonts (text is in Verdana; your name on the About page is in Radio Canada Bold) |
+| `assets/style.css` | Colours, fonts and text sizes, all listed at the top of the file. Text is in Verdana; your name and page titles are in Latin Modern Roman Bold (the LaTeX typeface). There are only three text sizes: small, body and title |
 | `_layouts/` | The page design. Leave this alone unless you want to change the layout |
 | `substack.html` | Sends anyone who visits the old Substack page to your Blog page. Leave it alone |
 | `.pages.yml` | Settings for the optional visual editor (see the end of this guide) |
@@ -131,7 +131,7 @@ permalink: /projects/
 ---
 ```
 
-then add it to the `navigation` list in `_config.yml`:
+The `title` appears as the big heading in the grey band at the top of the page, so don't repeat it as a heading in the text. (On the About page, the band shows your name instead, set by the `heading:` line in `index.md`.) Then add it to the `navigation` list in `_config.yml`:
 
 ```
   - name: "Projects"

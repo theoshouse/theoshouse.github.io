@@ -3,8 +3,6 @@ title: Podcasts
 permalink: /podcasts/
 ---
 
-# Podcasts
-
 {% assign episodes = site.podcasts | sort: "date" | reverse %}
 {% for episode in episodes %}
 <section class="episode" id="{{ episode.slug }}">
