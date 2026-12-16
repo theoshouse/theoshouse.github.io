@@ -1,6 +1,6 @@
 ---
 title: "Three mechanisms for AI catastrophe: an introduction"
-description: "How misuse, reward hacking and instrumental convergence could turn advanced AI into a catastrophic risk."
+description: "How misuse, reward hacking, and instrumental convergence could turn advanced AI into a catastrophic risk."
 ---
 
 AI is not currently powerful enough to pose a catastrophic risk to humanity, but capabilities are growing rapidly, perhaps exponentially. As more of the AI research and development process is automated by AI itself, the pace of progress could increase, and this effect grows larger over time as the share of AI R&D labour done by AI rather than humans grows. If future AI systems outperform humans in most cognitive domains, and they likely will, they could pose catastrophic risks on the order of human extinction or the permanent disempowerment of our species, much as chimpanzees were disempowered by us. I think it's helpful to view catastrophic risk as emanating from three principal mechanisms: misuse of AI by bad actors, reward hacking, and instrumental convergence. The first mechanism is a risk as such, the second is a central cause of AI misalignment, and the third explains why a misaligned AI would pose catastrophic risks.

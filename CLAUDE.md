@@ -1,6 +1,6 @@
 # Notes for Claude
 
-This is Theo's personal website, a Jekyll site published by GitHub Pages from `main`. Theo is not technical: explain things in plain language, write in Canadian English, and avoid em-dashes and emojis. `HOW-TO-EDIT.md` is Theo's own guide; keep it up to date when you change how the site works.
+This is Theo's personal website, a Jekyll site published by GitHub Pages from `main`. Theo is not technical: explain things in plain language, write in Canadian English with the Oxford comma ("the US, Canada, and the EU"), and avoid em-dashes and emojis. `HOW-TO-EDIT.md` is Theo's own guide; keep it up to date when you change how the site works.
 
 ## Publishing a blog post from a Google Doc
 
@@ -20,7 +20,7 @@ also_on:
 
 ## Podcasts
 
-Episodes are files in the `_podcasts` collection (front matter `title`, `date`, `description`, `slug`; body has the Spotify embed). `podcasts.md` lists them. `published: false` hides an episode; Vlahos, Lieven and Echols are hidden at Theo's request until Theo says otherwise.
+Episodes are files in the `_podcasts` collection (front matter `title`, `date`, `description`, `slug`; body has the Spotify embed). `podcasts.md` lists them. `published: false` hides an episode; Vlahos, Lieven, and Echols are hidden at Theo's request until Theo says otherwise.
 
 ## Substack
 

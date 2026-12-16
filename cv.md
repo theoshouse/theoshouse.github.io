@@ -5,7 +5,7 @@ permalink: /cv/
 
 <div class="cv" markdown="1">
 
-Authorized to work in the US, Canada and the EU.
+Authorized to work in the US, Canada, and the EU.
 
 [Download my CV as a PDF](/files/cv.pdf)
 
