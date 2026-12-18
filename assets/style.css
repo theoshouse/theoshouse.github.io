@@ -10,9 +10,9 @@
   --ui-font: Verdana, "DejaVu Sans", "DejaVu Sans Web", sans-serif;
   --title-font: "Latin Modern Roman", "Latin Modern Roman Web", Georgia, serif;
   /* Only three text sizes: small (menu, dates, notes, footer), body, and titles. */
-  --small: 0.8125rem;
-  --body: 1rem;
-  --title: 2.2rem;
+  --small: 0.6875rem;
+  --body: 0.85rem;
+  --title: 1.875rem;
 }
 
 /* Latin Modern Roman Bold (the LaTeX typeface) for your name and titles. Free under the GUST Font License, see fonts/LatinModern-LICENSE.txt. */
@@ -46,7 +46,7 @@ a { color: var(--text); text-decoration-color: var(--blue); text-decoration-thic
 /* The grey band at the top holds the menu and the page title */
 .band { background: var(--band); }
 .site-header, .page-heading, main, .site-footer p {
-  max-width: 870px;
+  max-width: 910px;
   padding-left: 1.25rem;
   padding-right: 1.25rem;
 }
