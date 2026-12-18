@@ -33,6 +33,11 @@ body {
   line-height: 1.15;
   color: var(--text);
   background: var(--background);
+  /* Lays the page out as a column so the blue band sits at the bottom even on short pages */
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
 }
 
 /* Links are black with a blue underline */
@@ -64,7 +69,7 @@ a { color: var(--text); text-decoration-color: var(--blue); text-decoration-thic
 .page-heading h1 { margin: 0; }
 .page-heading .post-date { margin: 0.6rem 0 0; }
 
-main { padding-top: 2rem; padding-bottom: 3rem; display: flow-root; }
+main { padding-top: 2rem; padding-bottom: 3rem; display: flow-root; flex: 1 0 auto; width: 100%; }
 
 /* Justified text. Hyphenation breaks long words at line ends so justified lines don't get big gaps. */
 main p, main li, blockquote, .has-sidenotes .sidenote { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
@@ -86,8 +91,11 @@ img { max-width: 100%; height: auto; }
 blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--border); color: var(--muted); }
 code { font-size: 0.9em; background: var(--band); padding: 0.1em 0.3em; border-radius: 3px; }
 
-/* The blue band at the bottom */
+/* The blue band at the bottom. It stays stuck to the bottom of the screen while you scroll. */
 .site-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
   background: var(--blue);
   padding: 1.25rem 0 1.75rem;
   color: #fff;
